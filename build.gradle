@@ -53,6 +53,13 @@ processResources {
 	}
 }
 
+// Lizenz mit in die .jar legen
+jar {
+	from('LICENSE') {
+		rename { "${it}_easy-place-2" }
+	}
+}
+
 tasks.withType(JavaCompile).configureEach {
 	it.options.encoding = 'UTF-8'
 	it.options.release = 21

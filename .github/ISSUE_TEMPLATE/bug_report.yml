@@ -1,0 +1,28 @@
+name: Bug report
+description: Something does not work / Etwas funktioniert nicht
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: English or German. Name the block and where you were looking.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Minecraft, Easy Place 2.0, Litematica and MaLiLib
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Debug message or log
+      description: Turn on "Debug messages" in the Easy Place 2.0 tab. Remove private data such as server addresses.
